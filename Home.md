@@ -20,8 +20,10 @@ The project started from a Raspberry Pi 4B system using a USB/FTDI RS485 adapter
 - [[ESPHome Installation]]
 - [[Waveshare ESP32-S3-RS485-CAN]]
 - [[Modbus Register Map]]
+- [[Troubleshooting]]
+- [[Validation Checklist]]
+- [[Compatibility Matrix]]
 - [[Compatible Rebrands]]
 - [[Home Assistant]]
 - [[Safety and Privacy]]
 - [[Comments and Feedback]]
-
