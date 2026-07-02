@@ -2,6 +2,8 @@
 
 This map is validated on one Mitsui/Midea-compatible unit. Other Midea-platform rebrands may match, partially match or differ. Treat writes as unsafe until the target unit has been validated.
 
+This page documents the normalized production ESPHome map. It is not the old development/test write map. The experimental write candidates from the development phase are intentionally not published as active controls. See [[Write Controls and Safety]] for the distinction between ESPHome Modbus writes, Home Assistant HEAT/COOL/OFF commands and test-only write candidates.
+
 ## Bus Settings
 
 | Setting | Value |
@@ -209,5 +211,6 @@ Register `11` is the only exposed write in the package:
 
 The exposed Home Assistant number has a broad `5..60 C` UI range, but the ESPHome `write_lambda` refuses unsafe values based on the live operating mode.
 
-For unvalidated units, disable or avoid writes until the register map and setpoint behavior are confirmed on the physical heat pump.
+Home Assistant may also expose local buttons/scripts such as `HEAT PDC`, `COOL PDC` and `OFF PDC`. Those are local installation commands based on `switch.pdc_caldo` and `switch.pdc_freddo`; they are not generic ESPHome Modbus write entities. The mode change is verified by reading registers `1` and `101` after the command.
 
+For unvalidated units, disable or avoid writes until the register map and setpoint behavior are confirmed on the physical heat pump.

@@ -21,6 +21,7 @@ The project started from a Raspberry Pi 4B system using a USB/FTDI RS485 adapter
 - [[Waveshare ESP32-S3-RS485-CAN]]
 - [[HMI KJR-120K RS485 Wiring]]
 - [[Modbus Register Map]]
+- [[Write Controls and Safety]]
 - [[Troubleshooting]]
 - [[Validation Checklist]]
 - [[Compatibility Matrix]]
