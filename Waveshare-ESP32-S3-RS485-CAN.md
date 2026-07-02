@@ -19,6 +19,12 @@ This is the validated board for the current ESPHome port.
 | Parity | none |
 | Stop bits | 1 |
 
+## Heat Pump Wiring
+
+The validated installation connects the Waveshare RS485 port to the wired HMI/controller terminals, not directly to a removed controller.
+
+See [[HMI KJR-120K RS485 Wiring]] for photos and the H1/H2 terminal mapping.
+
 ## Italiano
 
 Il progetto usa solo la parte RS485 della board. Il transceiver CAN non e richiesto.

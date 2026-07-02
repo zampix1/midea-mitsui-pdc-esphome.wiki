@@ -17,6 +17,12 @@ Il codice commerciale piu probabile della macchina usata per sviluppare il proge
 | unita esterna | `SHPAO10RP24MI` | probabile, da confermare con targhetta fisica |
 | unita interna/idronica | `SHPAI100RP24MI` | probabile, da confermare con targhetta fisica |
 
+Controller/HMI validato:
+
+| Parte | Codice | Collegamento Modbus |
+| --- | --- | --- |
+| HMI cablato | `KJR.120K.D.1.1.1-1` | morsetti RS485 `H1/H2`, visibili anche come famiglia `A/B`, `HA/HB` |
+
 Non pubblicare targhette con seriali o dati privati. Per confermare il modello, trascrivere solo marca e codice commerciale.
 
 ### Midea: famiglia target
@@ -112,6 +118,12 @@ The most likely commercial pairing for the development unit is:
 | outdoor unit | `SHPAO10RP24MI` | likely, confirm from physical nameplate |
 | indoor/hydronic unit | `SHPAI100RP24MI` | likely, confirm from physical nameplate |
 
+Validated controller/HMI:
+
+| Part | Code | Modbus wiring |
+| --- | --- | --- |
+| wired HMI | `KJR.120K.D.1.1.1-1` | RS485 `H1/H2` terminals, also seen as `A/B`, `HA/HB` label family |
+
 Do not publish nameplate photos with serial numbers or private data. Transcribe only brand and commercial model code.
 
 ### Midea target family
@@ -174,4 +186,3 @@ Mitsui monobloc candidates:
 - Mitsui heat pumps product pages: https://mitsuiairconditioner.com/en/heat-pumps/
 - Mitsui heat-pump data sheets: https://mitsuiairconditioner.com/en/data-sheets/
 - Community Midea Modbus compatibility notes: https://taphome.com/en/compatibility/midea-heat-pump/
-

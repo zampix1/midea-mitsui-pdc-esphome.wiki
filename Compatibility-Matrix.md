@@ -17,7 +17,7 @@ This page tracks validated and reported devices. Add reports through Discussions
 
 | Brand | Model | Controller/HMI | Board | Read status | Write status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mitsui | Split PDC 10 kW, likely `SHPAO10RP24MI` + `SHPAI100RP24MI` | wired HMI/controller | Waveshare ESP32-S3-RS485-CAN | validated | register `11` validated | Baseline used to build this project. Exact commercial code should be confirmed from physical nameplate. |
+| Mitsui | Split PDC 10 kW, likely `SHPAO10RP24MI` + `SHPAI100RP24MI` | `KJR.120K.D.1.1.1-1`, H1/H2 RS485 terminals | Waveshare ESP32-S3-RS485-CAN | validated | register `11` validated | Baseline used to build this project. Exact commercial code should be confirmed from physical nameplate. |
 | Mitsui | `SHPAO4RP24MI` + `SHPAI60RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
 | Mitsui | `SHPAO6RP24MI` + `SHPAI60RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
 | Mitsui | `SHPAO8RP24MI` + `SHPAI100RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
