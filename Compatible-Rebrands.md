@@ -6,6 +6,25 @@ Molte pompe di calore aria-acqua vendute con marchi locali sono varianti o rebra
 
 Non basta pero che la macchina "somigli" a una Midea. La mappa Modbus va verificata.
 
+Per l'elenco dei modelli Mitsui/Midea piu vicini al progetto, vedere [[Supported Models]].
+
+### Rebrand citati da fonti community
+
+Questi marchi sono citati in progetti o guide community come cloni/rebrand Midea. Non sono validati da questo progetto finche qualcuno non pubblica un report con letture e test controllati:
+
+- Airwell
+- Artel
+- Clivet Swan
+- Concept
+- Ferroli
+- Hajdu
+- Hyundai
+- Immergas
+- Inventor
+- Kaisai
+- Kaysun
+- YORK
+
 ### Procedura prudente
 
 1. Collegare RS485.
@@ -20,6 +39,25 @@ Non basta pero che la macchina "somigli" a una Midea. La mappa Modbus va verific
 Many air-to-water heat pumps sold under local brands are Midea platform variants or close rebrands. This project may therefore work, fully or partially, with other brands as well.
 
 However, visual similarity is not enough. The Modbus map must be verified.
+
+For the closest Mitsui/Midea model families, see [[Supported Models]].
+
+### Rebrands mentioned by community sources
+
+These brands are mentioned by community projects or guides as Midea clones/rebrands. They are not validated by this project until someone provides a report with reads and controlled write tests:
+
+- Airwell
+- Artel
+- Clivet Swan
+- Concept
+- Ferroli
+- Hajdu
+- Hyundai
+- Immergas
+- Inventor
+- Kaisai
+- Kaysun
+- YORK
 
 ### Safe validation flow
 

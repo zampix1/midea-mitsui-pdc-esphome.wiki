@@ -8,6 +8,7 @@
 - [[Troubleshooting]]
 - [[Validation Checklist]]
 - [[Compatibility Matrix]]
+- [[Supported Models]]
 - [[Compatible Rebrands]]
 - [[Home Assistant]]
 - [[Safety and Privacy]]

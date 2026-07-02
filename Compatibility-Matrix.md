@@ -7,6 +7,7 @@ This page tracks validated and reported devices. Add reports through Discussions
 | Status | Meaning |
 | --- | --- |
 | `validated` | Read and controlled write tested on physical hardware. |
+| `candidate` | Strong family/model match, but not tested by this project. Start read-only. |
 | `read-ok` | Main read registers match the HMI/controller. |
 | `partial` | Some values work but differences are known. |
 | `pending` | Claimed compatible but not validated. |
@@ -16,9 +17,19 @@ This page tracks validated and reported devices. Add reports through Discussions
 
 | Brand | Model | Controller/HMI | Board | Read status | Write status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Mitsui | Midea-platform PDC | wired HMI/controller | Waveshare ESP32-S3-RS485-CAN | validated | register `11` validated | Baseline used to build this project. |
-| Midea | unknown | unknown | unknown | pending | not tested | Expected family target, needs user reports. |
+| Mitsui | Split PDC 10 kW, likely `SHPAO10RP24MI` + `SHPAI100RP24MI` | wired HMI/controller | Waveshare ESP32-S3-RS485-CAN | validated | register `11` validated | Baseline used to build this project. Exact commercial code should be confirmed from physical nameplate. |
+| Mitsui | `SHPAO4RP24MI` + `SHPAI60RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
+| Mitsui | `SHPAO6RP24MI` + `SHPAI60RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
+| Mitsui | `SHPAO8RP24MI` + `SHPAI100RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
+| Mitsui | `SHPAO12RP24MI`, `SHPAO14RP24MI`, `SHPAO16RP24MI` + `SHPAI160RP24MI` | wired HMI/controller | unknown | candidate | not tested | Same split family candidate. Validate read-only before writes. |
+| Mitsui | `SHPAO12RP24P3MI`, `SHPAO14RP24P3MI`, `SHPAO16RP24P3MI` + `SHPAI160RP24MI` | wired HMI/controller | unknown | candidate | not tested | Three-phase split family candidate. Validate read-only before writes. |
+| Mitsui | `MHPP*RP24MI` / `MHPP*RP24P3MI` monobloc | wired HMI/controller | unknown | candidate | not tested | Same brand/family candidate, but not validated by this project. |
+| Midea | `MHA-V4W/D2N8-B` .. `MHA-V16W/D2N8-B` with `HB-A*` hydronic box | wired HMI/controller | unknown | candidate | not tested | Expected M-Thermal Arctic / A Series target family. |
+| Midea | `MHA-V12W/D2RN8-B`, `MHA-V14W/D2RN8-B`, `MHA-V16W/D2RN8-B` with `HB-A160` hydronic box | wired HMI/controller | unknown | candidate | not tested | Three-phase expected target family. |
+| Midea | M-Thermal Nature / R290 / Arctic HT / `D2N7` families | unknown | unknown | unknown | unknown | not tested | Do not assume compatibility. Needs full read-only validation. |
 | Italian/local rebrand | unknown | unknown | unknown | pending | not tested | Many may be Midea platform clones; validate before writes. |
+
+See also: [[Supported Models]].
 
 ## Report Template
 
@@ -43,4 +54,3 @@ Notes:
 ## Privacy
 
 Do not publish real IP addresses, MAC addresses, serial numbers, Wi-Fi data, Home Assistant tokens or screenshots with private data.
-
