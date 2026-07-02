@@ -21,7 +21,7 @@ Controller/HMI validato:
 
 | Parte | Codice | Collegamento Modbus |
 | --- | --- | --- |
-| HMI cablato | `KJR.120K.D.1.1.1-1` | morsetti RS485 `H1/H2`, visibili anche come famiglia `A/B`, `HA/HB` |
+| HMI cablato | `KJR.120K.D.1.1.1-1` | bus Modbus validato sui morsetti `H1/H2` in basso a destra; dalla morsettiera `X/Y/E/B/A` e' stato usato solo riferimento/GND |
 
 Non pubblicare targhette con seriali o dati privati. Per confermare il modello, trascrivere solo marca e codice commerciale.
 
@@ -122,7 +122,7 @@ Validated controller/HMI:
 
 | Part | Code | Modbus wiring |
 | --- | --- | --- |
-| wired HMI | `KJR.120K.D.1.1.1-1` | RS485 `H1/H2` terminals, also seen as `A/B`, `HA/HB` label family |
+| wired HMI | `KJR.120K.D.1.1.1-1` | validated Modbus bus on the lower-right `H1/H2` terminals; only reference/GND was used from the `X/Y/E/B/A` strip |
 
 Do not publish nameplate photos with serial numbers or private data. Transcribe only brand and commercial model code.
 

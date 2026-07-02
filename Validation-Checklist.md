@@ -9,7 +9,8 @@ Use this checklist before enabling writes on any unit that is not already valida
 - [ ] ESP32 alimentato stabilmente.
 - [ ] RS485 A/B collegati.
 - [ ] HMI/controller cablato identificato; baseline validata: `KJR.120K.D.1.1.1-1`.
-- [ ] ESP32 collegato in parallelo ai morsetti HMI `H1/H2` o `A/B`.
+- [ ] ESP32 collegato in parallelo ai morsetti HMI `H1/H2` in basso a destra.
+- [ ] Eventuale riferimento/GND preso dalla morsettiera `X/Y/E/B/A`; i morsetti `A/B` di quella morsettiera non sono usati come bus Modbus validato.
 - [ ] LED traffico RS485 coerente con polling.
 - [ ] Baud `9600`, parity `NONE`, stop bits `1`.
 - [ ] Slave address `1` confermato.
@@ -81,7 +82,8 @@ Non includere IP, MAC, seriali, screenshot privati o credenziali.
 - [ ] ESP32 has stable power.
 - [ ] RS485 A/B are wired.
 - [ ] Wired HMI/controller identified; validated baseline: `KJR.120K.D.1.1.1-1`.
-- [ ] ESP32 wired in parallel to the HMI `H1/H2` or `A/B` terminals.
+- [ ] ESP32 wired in parallel to the lower-right HMI `H1/H2` terminals.
+- [ ] Optional reference/GND taken from the `X/Y/E/B/A` strip; the `A/B` terminals on that strip are not used as the validated Modbus bus.
 - [ ] RS485 traffic LED matches polling activity.
 - [ ] Baud `9600`, parity `NONE`, stop bits `1`.
 - [ ] Slave address `1` confirmed.
