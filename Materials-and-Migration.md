@@ -8,7 +8,7 @@
 | --- | --- |
 | Waveshare ESP32-S3-RS485-CAN | Nodo ESPHome con RS485 integrata |
 | Cavo USB-C | Flash iniziale, alimentazione e debug |
-| Linee dati RS485 | Bus Modbus verso HMI/controller KJR.120K, morsetti H1/H2 in basso a destra |
+| Linee dati RS485 | Bus Modbus verso HMI KJRH-120F/BMK0-E, morsetti H1/H2 sul retro |
 | Home Assistant | Sensori, automazioni e dashboard |
 | ESPHome | Firmware, OTA e API nativa Home Assistant |
 | Box/supporto DIN opzionale | Installazione ordinata vicino alla PDC |
@@ -39,7 +39,7 @@
 | --- | --- |
 | Waveshare ESP32-S3-RS485-CAN | ESPHome node with integrated RS485 |
 | USB-C cable | Initial flashing, power and debugging |
-| RS485 data lines | Modbus bus to the KJR.120K HMI/controller lower-right H1/H2 terminals |
+| RS485 data lines | Modbus bus to H1/H2 on the back of the KJRH-120F/BMK0-E HMI |
 | Home Assistant | Sensors, automations and dashboard |
 | ESPHome | Firmware, OTA and native Home Assistant API |
 | Optional enclosure/DIN support | Cleaner installation near the heat pump |

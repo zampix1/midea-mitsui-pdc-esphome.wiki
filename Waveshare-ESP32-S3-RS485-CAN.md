@@ -23,7 +23,7 @@ This is the validated board for the current ESPHome port.
 
 The validated installation connects the Waveshare RS485 port to the wired HMI/controller terminals, not directly to a removed controller.
 
-See [[HMI KJR-120K RS485 Wiring]] for photos and the H1/H2 terminal mapping. On the validated HMI, the Modbus data pair is the lower-right `H1/H2` terminal pair; the `A/B` labels on the `X/Y/E/B/A` strip are not used as the validated Modbus bus.
+See the [HMI KJRH-120F/BMK0-E photo and wiring guide](https://github.com/zampix1/midea-mitsui-pdc-esphome/wiki/HMI-KJR-120K-RS485-Wiring) for the complete PCB, product label and H1/H2 close-up. The HMI housing must be opened with power isolated to reach the rear `H1/H2` pair; the `A/B` labels on the `X/Y/E/B/A` strip are not the validated Modbus data pair.
 
 ## Italiano
 

@@ -21,7 +21,10 @@ Controller/HMI validato:
 
 | Parte | Codice | Collegamento Modbus |
 | --- | --- | --- |
-| HMI cablato | `KJR.120K.D.1.1.1-1` | bus Modbus validato sui morsetti `H1/H2` in basso a destra; dalla morsettiera `X/Y/E/B/A` e' stato usato solo riferimento/GND |
+| HMI cablato, modello sull'etichetta | `KJRH-120F/BMK0-E` | bus Modbus validato sui morsetti `H1/H2` sul retro dell'HMI |
+| PCB dell'HMI, serigrafia | `KJR.120K.D.1.1.1-1` | identificazione della scheda, distinta dal modello commerciale HMI |
+
+[Foto complete, etichetta modello e cablaggio H1/H2](https://github.com/zampix1/midea-mitsui-pdc-esphome/wiki/HMI-KJR-120K-RS485-Wiring).
 
 Non pubblicare targhette con seriali o dati privati. Per confermare il modello, trascrivere solo marca e codice commerciale.
 
@@ -122,7 +125,10 @@ Validated controller/HMI:
 
 | Part | Code | Modbus wiring |
 | --- | --- | --- |
-| wired HMI | `KJR.120K.D.1.1.1-1` | validated Modbus bus on the lower-right `H1/H2` terminals; only reference/GND was used from the `X/Y/E/B/A` strip |
+| wired HMI, product-label model | `KJRH-120F/BMK0-E` | validated Modbus bus on `H1/H2` at the back of the HMI |
+| HMI PCB, silkscreen marking | `KJR.120K.D.1.1.1-1` | board identification, distinct from the HMI product model |
+
+[Full photos, model label and H1/H2 wiring](https://github.com/zampix1/midea-mitsui-pdc-esphome/wiki/HMI-KJR-120K-RS485-Wiring).
 
 Do not publish nameplate photos with serial numbers or private data. Transcribe only brand and commercial model code.
 
